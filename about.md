@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-My name is Nick Porter and I'm thankful you've taken the time to look around my little corner of the internet. Please consider checking out my [Teachers Pay Teachers "store"](https://www.teacherspayteachers.com/Store/Middle-School-Earth-Science)--everything is free and transitioning to open source.
+My name is Nick Porter and I'm thankful you've taken the time to look around my little corner of the internet. Please consider checking out my [Teachers Pay Teachers](https://www.teacherspayteachers.com/Store/Middle-School-Earth-Science) store--everything is free and transitioning to open source.
 
 ### TEACHING EXPERIENCE
 * 16+ years teaching science and technology in an urban school district.  
